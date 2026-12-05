@@ -82,7 +82,7 @@ export default function CurrencyTab() {
       )}
 
       <p className="mt-6 text-center text-[11.5px] text-(--color-text-dim)">
-        Velora is VeldoraMC's in-game currency.
+        Velora is PrimalMC's in-game currency.
       </p>
     </div>
   );
