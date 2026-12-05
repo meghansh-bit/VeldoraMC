@@ -8,7 +8,7 @@ export default function LinkMinecraft() {
   const [session, setSession] = useState(null);
   const [checking, setChecking] = useState(true);
   const [method, setMethod] = useState("code");
-  useSeo({ title: "Link Minecraft", description: "Link your VeldoraMC website profile using email verification or an in-game code.", path: "/link-minecraft", noindex: true });
+  useSeo({ title: "Link Minecraft", description: "Link your PrimalMC website profile using email verification or an in-game code.", path: "/link-minecraft", noindex: true });
 
   useEffect(() => {
     let active = true;
@@ -36,7 +36,7 @@ export default function LinkMinecraft() {
         <div className="portal-icon"><Link2 size={29}/></div>
         <h1>LINK MINECRAFT<span>.</span><br/><span>ONE PROFILE. YOUR LEGACY.</span></h1>
       </div>
-      <p className="portal-intro">Choose how you'd like to verify your VeldoraMC player identity. Linking is optional and does not sign you out of Minecraft.</p>
+      <p className="portal-intro">Choose how you'd like to verify your PrimalMC player identity. Linking is optional and does not sign you out of Minecraft.</p>
 
       <section className="relative mt-6 overflow-hidden rounded-xl border border-cyan-300/20 bg-[#11131c] p-5 sm:p-7">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-400/10 via-transparent to-violet-400/10"/>
