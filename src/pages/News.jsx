@@ -13,17 +13,17 @@ export default function News() {
   useSeo({
     title: "Announcements",
     description:
-      "Season recaps, community events, and every announcement from the VeldoraMC Minecraft server.",
+      "Season recaps, community events, and every announcement from the PrimalMC Minecraft server.",
     path: "/news",
   });
   return (
     <section className="mx-auto max-w-7xl px-4 py-6 sm:px-6 s">
       <h1 className="title gold-gradient-text">Announcements</h1>
       <p className="p">
-        Official VeldoraMC updates, events, maintenance notes, and community news.
+        Official PrimalMC updates, events, maintenance notes, and community news.
       </p>
 
-      {posts.length === 0 ? <div className="mt-8 rounded-xl border border-white/10 p-8 text-center"><h2 className="text-xl font-semibold">No announcements yet</h2><p className="mt-2 text-sm text-(--color-text-muted)">Check back soon for official VeldoraMC updates.</p></div> : <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {posts.length === 0 ? <div className="mt-8 rounded-xl border border-white/10 p-8 text-center"><h2 className="text-xl font-semibold">No announcements yet</h2><p className="mt-2 text-sm text-(--color-text-muted)">Check back soon for official PrimalMC updates.</p></div> : <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map(
           ({ slug, image, category, tone, date, title, excerpt }) => (
             <PixelBox
