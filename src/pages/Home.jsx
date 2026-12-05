@@ -5,7 +5,7 @@ import { ArrowDown, ArrowRight, Check, Copy, Crown, Heart, Shield, Users, Zap, G
 import { useSeo } from "../hooks/useSeo";
 import lifestealImage from "../assets/hero/rear.png";
 
-const SERVER_IP = "primalmc.mc-dns.net";
+const SERVER_IP = "veldoramc.mc-dns.net";
 const DISCORD_URL = "https://discord.gg/NruxFSnrUe";
 
 function HeartMark({ className = "" }) {
