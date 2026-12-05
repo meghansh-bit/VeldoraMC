@@ -11,7 +11,7 @@ export default function RootLayout() {
         <Outlet />
       </main>
       <Footer />
-      <a className="veldora-support-float" href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer" aria-label="Get VeldoraMC support on Discord"><span className="veldora-support-icon"><Headset size={20} strokeWidth={2.5} /></span><span>Support</span></a>
+      <a className="veldora-support-float" href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer" aria-label="Get PrimalMC support on Discord"><span className="veldora-support-icon"><Headset size={20} strokeWidth={2.5} /></span><span>Support</span></a>
     </div>
   );
 }
