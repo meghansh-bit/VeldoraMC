@@ -22,7 +22,7 @@ const features = [
 
 export default function Lifesteal() {
   const [copied, setCopied] = useState(false);
-  const serverIp = "primalmc.mc-dns.net";
+  const serverIp = "veldoramc.mc-dns.net";
   useSeo({ title: "Lifesteal — PrimalMC", description: "Discover PrimalMC Lifesteal: PvP, base raiding, warzones, heart stealing, and team rivalries.", path: "/lifesteal" });
   async function copyIp() {
     if (!serverIp) return;
