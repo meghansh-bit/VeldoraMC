@@ -85,9 +85,9 @@ export default function Store() {
         <p>Everything you need to make your mark. Unlock exclusive ranks, open crate rewards and grab a bundle packed with rewards.</p>
         <div className="sf-hero-actions"><a href="#catalog" className="sf-btn sf-btn-main">Explore the store <ArrowRight size={16}/></a></div>
         <div className="sf-hero-community">
-          <button type="button" className="sf-server-ip" onClick={() => { navigator.clipboard?.writeText("primalmc.mc-dns.net").then(() => { setIpCopied(true); window.setTimeout(() => setIpCopied(false), 1600); }).catch(() => {}); }}>
+          <button type="button" className="sf-server-ip" onClick={() => { navigator.clipboard?.writeText("veldoramc.mc-dns.net").then(() => { setIpCopied(true); window.setTimeout(() => setIpCopied(false), 1600); }).catch(() => {}); }}>
             <span className="sf-ip-label"><span className="sf-live-dot"/> SERVER IP</span>
-            <strong>primalmc.mc-dns.net</strong>
+            <strong>veldoramc.mc-dns.net</strong>
             <span className="sf-ip-copy">{ipCopied ? <Check size={14}/> : <Copy size={14}/>} {ipCopied ? "COPIED" : "COPY IP"}</span>
           </button>
           <a href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer" className="sf-discord-hero" aria-label="Join PrimalMC Discord">
@@ -115,7 +115,7 @@ export default function Store() {
         <p className="sf-seo-intro">PrimalMC is a Minecraft Lifesteal multiplayer server built around survival, player-versus-player battles, base building, teams and heart progression. Join the community, make your mark, and explore the official PrimalMC store for in-game ranks and rewards.</p>
         <div className="sf-seo-faq">
           <details><summary>What is the PrimalMC Minecraft server?</summary><p>PrimalMC is a Lifesteal Minecraft server where players gather resources, build bases, team up, compete in PvP and progress through the Lifesteal experience.</p></details>
-          <details><summary>What is the PrimalMC server IP?</summary><p>Use <strong>primalmc.mc-dns.net</strong> as the PrimalMC server address. Check the <a href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer">PrimalMC Discord</a> for connection help and server updates.</p></details>
+          <details><summary>What is the PrimalMC server IP?</summary><p>Use <strong>veldoramc.mc-dns.net</strong> as the PrimalMC server address. Check the <a href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer">PrimalMC Discord</a> for connection help and server updates.</p></details>
           <details><summary>What can I get from the PrimalMC store?</summary><p>The official store features rank upgrades, crate keys and deal bundles. Product availability and checkout status are shown on each store listing.</p></details>
           <details><summary>Where can I find PrimalMC news and support?</summary><p>Join the <a href="https://discord.gg/NruxFSnrUe" target="_blank" rel="noreferrer">PrimalMC Discord community</a> for announcements, launch information and help from the team.</p></details>
         </div>
