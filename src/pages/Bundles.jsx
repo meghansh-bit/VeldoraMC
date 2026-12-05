@@ -18,7 +18,7 @@ const currencyMeta = {
 const format = (value, currency) => new Intl.NumberFormat(currency === "USD" ? "en-US" : currency === "PKR" ? "en-PK" : "en-IN", { maximumFractionDigits: currency === "INR" ? 0 : 2 }).format(value);
 
 export default function Bundles() {
-  useSeo({ title: "Bundles & Ranks", description: "Explore VeldoraMC Lifesteal bundles and ranks.", path: "/bundles" });
+  useSeo({ title: "Bundles & Ranks", description: "Explore PrimalMC Lifesteal bundles and ranks.", path: "/bundles" });
   const [currency, setCurrency] = useState("INR");
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
@@ -46,7 +46,7 @@ export default function Bundles() {
 
   return <section className="bundles-page">
     <div className="bundles-hero">
-      <span className="bundles-eyebrow"><Zap size={14} /> VELDORAMC · LIFESTEAL STORE</span>
+      <span className="bundles-eyebrow"><Zap size={14} /> PRIMALMC · LIFESTEAL STORE</span>
       <h1>Choose your <span>power.</span></h1>
       <p>Rank up, gear up, and make your mark. Bundles are ready to connect to the live store.</p>
       <div className="currency-row"><label htmlFor="bundle-currency">Display currency</label><select id="bundle-currency" value={currency} onChange={(e) => setCurrency(e.target.value)}>{Object.entries(currencyMeta).map(([code, c]) => <option key={code} value={code}>{code} · {c.label}</option>)}</select><small>INR equivalent is shown on every bundle. Display conversions are estimates.</small></div>
