@@ -70,11 +70,11 @@ export default function AdminDashboard() {
     <main style={{ minHeight: "100vh", background: "#101218", color: "#f2f4fa", display: "grid", placeItems: "center", padding: 20 }}>
       <section style={{ ...panelStyle, maxWidth: 460, textAlign: "center" }}>
         <ShieldCheck size={34} color="#aebaff" />
-        <p style={{ color: "#aebaff", fontSize: 10, letterSpacing: ".16em", fontWeight: 800 }}>VELDORAMC CONTROL CENTER</p>
+        <p style={{ color: "#aebaff", fontSize: 10, letterSpacing: ".16em", fontWeight: 800 }}>PRIMALMC CONTROL CENTER</p>
         <h1 style={{ fontSize: 28, margin: "10px 0" }}>Admin access only.</h1>
         <p style={muted}>{userEmail ? "Your current session does not contain the required Supabase administrator role. Sign out and back in after the role has been updated." : "Sign in with your authorized administrator account to continue."}</p>
         <button style={buttonStyle} onClick={() => navigate("/login", { state: { from: "/admin" } })}>Go to sign in</button>
-        <p><a style={{ color: "#aebaff" }} href="/">Return to VeldoraMC</a></p>
+        <p><a style={{ color: "#aebaff" }} href="/">Return to PrimalMC</a></p>
       </section>
     </main>
   );
@@ -82,7 +82,7 @@ export default function AdminDashboard() {
   return (
     <main style={{ minHeight: "100vh", background: "#101218", color: "#f2f4fa", fontFamily: "Inter,system-ui,sans-serif" }}>
       <header style={{ minHeight: 72, borderBottom: "1px solid #292e39", background: "#151820", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 14, padding: "14px clamp(16px,4vw,56px)", flexWrap: "wrap" }}>
-        <Link to="/admin" style={{ color: "#f2f4fa", textDecoration: "none", fontWeight: 900, letterSpacing: ".08em" }}>VELDORA<span style={{ color: "#aebaff" }}>MC</span> <span style={{ color: "#929bad", fontSize: 10 }}>CONTROL CENTER</span></Link>
+        <Link to="/admin" style={{ color: "#f2f4fa", textDecoration: "none", fontWeight: 900, letterSpacing: ".08em" }}>PRIMAL<span style={{ color: "#aebaff" }}>MC</span> <span style={{ color: "#929bad", fontSize: 10 }}>CONTROL CENTER</span></Link>
         <div style={{ display: "flex", gap: 9, flexWrap: "wrap" }}>
           <Link to="/admin/tickets" style={buttonStyle}><Ticket size={15}/> Support tickets {openCount !== null ? `(${openCount} open)` : ""}</Link>
           <Link to="/admin/news" style={buttonStyle}><FileText size={15}/> News & announcements</Link>
@@ -142,7 +142,7 @@ export default function AdminDashboard() {
         </section>
 
         <footer style={{ ...muted, display: "flex", justifyContent: "space-between", gap: 12, flexWrap: "wrap", marginTop: 24, fontSize: 11 }}>
-          <span>© {new Date().getFullYear()} VeldoraMC Control Center</span>
+          <span>© {new Date().getFullYear()} PrimalMC Control Center</span>
           <span><ShieldCheck size={13} style={{ display: "inline", verticalAlign: "middle", marginRight: 5 }}/>Supabase administrator session</span>
         </footer>
       </div>
