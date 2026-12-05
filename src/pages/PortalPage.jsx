@@ -5,8 +5,8 @@ import { useSeo } from "../hooks/useSeo";
 import { supabase } from "../lib/supabase";
 
 const pages = {
-  "/profiles": { num:"01", eyebrow:"PLAYER DIRECTORY", title:"PLAYER PROFILES", accent:"YOUR LEGACY.", intro:"A home for every adventurer. Search players, view stats, and follow the stories unfolding across VeldoraMC.", icon:Users, cards:[["Public profiles","Minecraft name, avatar, rank, and recent achievements."],["Personal stats","Kills, hearts, streaks, and playtime when game data is connected."],["Player history","A timeline for milestones and notable moments."]] },
-  "/community": { num:"03", eyebrow:"FIND YOUR ALLIANCE", title:"COMMUNITY", accent:"PLAY TOGETHER.", intro:"Meet your next duo, plan your next raid, and be first to hear when VeldoraMC opens.", icon:MessageCircle, cards:[["Discord server","Invite link will be added before launch."],["Events & announcements","Community events, updates, and launch news."],["Rules & safety","A welcoming community with clear expectations."]] },
+  "/profiles": { num:"01", eyebrow:"PLAYER DIRECTORY", title:"PLAYER PROFILES", accent:"YOUR LEGACY.", intro:"A home for every adventurer. Search players, view stats, and follow the stories unfolding across PrimalMC.", icon:Users, cards:[["Public profiles","Minecraft name, avatar, rank, and recent achievements."],["Personal stats","Kills, hearts, streaks, and playtime when game data is connected."],["Player history","A timeline for milestones and notable moments."]] },
+  "/community": { num:"03", eyebrow:"FIND YOUR ALLIANCE", title:"COMMUNITY", accent:"PLAY TOGETHER.", intro:"Meet your next duo, plan your next raid, and be first to hear when PrimalMC opens.", icon:MessageCircle, cards:[["Discord server","Invite link will be added before launch."],["Events & announcements","Community events, updates, and launch news."],["Rules & safety","A welcoming community with clear expectations."]] },
 };
 
 const TICKET_CATEGORIES = ["General question", "Account help", "Store / purchase", "Player report", "Bug report", "Ban appeal", "Other"];
@@ -152,7 +152,7 @@ const HALL_CATEGORIES = [
 ];
 
 function HallOfFame() {
-  useSeo({ title:"Hall of Fame", description:"Explore the VeldoraMC Hall of Fame: top kills, Velora collectors, richest players, and leading teams.", path:"/leaderboard" });
+  useSeo({ title:"Hall of Fame", description:"Explore the PrimalMC Hall of Fame: top kills, Velora collectors, richest players, and leading teams.", path:"/leaderboard" });
   return <main className="portal-page">
     <div className="portal-glow"/>
     <div className="portal-inner">
@@ -161,7 +161,7 @@ function HallOfFame() {
         <div className="portal-icon"><Trophy size={29}/></div>
         <h1>HALL OF FAME<span>.</span><br/><span>THE BEST OF THE REALM.</span></h1>
       </div>
-      <p className="portal-intro">Every kill, every coin, every victory. This is where VeldoraMC's legends will be remembered.</p>
+      <p className="portal-intro">Every kill, every coin, every victory. This is where PrimalMC's legends will be remembered.</p>
       <div className="coming-banner"><span className="live-dot"/><div><b>WAITING FOR LIVE SERVER STATS</b><small>These rankings will populate once the Minecraft stats integration is connected. No made-up scores or player rankings.</small></div></div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {HALL_CATEGORIES.map(({id,title,subtitle,detail,icon:Icon,accent,glow},index) => <section key={id} className="relative overflow-hidden rounded-xl border border-white/10 bg-[#11131c] p-5 sm:p-6">
