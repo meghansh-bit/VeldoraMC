@@ -5,7 +5,7 @@ import { ArrowDown, ArrowRight, Check, Copy, Crown, Heart, Shield, Users, Zap, G
 import { useSeo } from "../hooks/useSeo";
 import lifestealImage from "../assets/hero/rear.png";
 
-const SERVER_IP = "veldoramc.mc-dns.net";
+const SERVER_IP = "primalmc.mc-dns.net";
 const DISCORD_URL = "https://discord.gg/NruxFSnrUe";
 
 function HeartMark({ className = "" }) {
@@ -24,7 +24,7 @@ export default function Home() {
   const [copied, setCopied] = useState(false);
   const [announcements, setAnnouncements] = useState([]);
   useEffect(() => { let active = true; supabase.from("news_posts").select("slug,title,excerpt,category,created_at").eq("published", true).order("created_at", { ascending: false }).limit(3).then(({ data }) => { if (active && data) setAnnouncements(data); }); return () => { active = false; }; }, []);
-  useSeo({ title: "VeldoraMC — Explore the Gamemodes", description: "Explore VeldoraMC Minecraft gamemodes, meet the community, and find your next adventure.", path: "/", image: "https://veldoramc.vercel.app/og-image.svg" });
+  useSeo({ title: "PrimalMC — Explore the Gamemodes", description: "Explore PrimalMC Minecraft gamemodes, meet the community, and find your next adventure.", path: "/", image: "https://primalmc.vercel.app/og-image.svg" });
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
@@ -61,8 +61,8 @@ export default function Home() {
         <div className="vld-scene-shade" /><div className="vld-scene-glow vld-glow-one" /><div className="vld-scene-glow vld-glow-two" /><div className="vld-scene-grid" /><div className="vld-scene-grain" />
       </div>
       <div className="vld-hero-content">
-        <a className="vld-brand" href="#top" aria-label="VeldoraMC home"><span className="vld-brand-mark"><HeartMark /></span><span className="vld-brand-name">VELDORA<span>MC</span></span></a>
-        <div className="vld-kicker"><i /> THE VELDORAMC NETWORK <b>·</b> MINECRAFT</div>
+        <a className="vld-brand" href="#top" aria-label="PrimalMC home"><span className="vld-brand-mark"><HeartMark /></span><span className="vld-brand-name">PRIMAL<span>MC</span></span></a>
+        <div className="vld-kicker"><i /> THE PRIMALMC NETWORK <b>·</b> MINECRAFT</div>
         <h1 id="vld-hero-title">YOUR NEXT<br/><span>ADVENTURE STARTS HERE.</span></h1>
         <p className="vld-hero-copy">Discover a world of custom experiences, find your people, and choose the gamemode that fits your style. Your next adventure starts here.</p>
         <div className="vld-hero-actions"><a className="vld-button vld-button-primary" href="#join">Enter the realm <ArrowRight size={17}/></a><a className="vld-button vld-button-glass" href={DISCORD_URL} target="_blank" rel="noreferrer"><DiscordIcon/> Join Discord</a></div>
@@ -71,17 +71,17 @@ export default function Home() {
       <a className="vld-scroll-cue" href="#realm"><span>EXPLORE GAMEMODES</span><ArrowDown size={15}/></a><div className="vld-hero-index">01 <span>/</span> 04</div>
     </section>
 
-    <section className="vld-announcements vld-section" id="announcements"><div className="vld-announcement-heading"><div><div className="vld-overline">FROM THE REALM <span>— LATEST UPDATES</span></div><h2>Word travels<br/><em>through the realm.</em></h2></div><Link className="vld-text-link" to="/news">All announcements <ArrowRight size={16}/></Link></div>{announcements.length ? <div className="vld-announcement-grid">{announcements.map((post) => <article className="vld-announcement-card" key={post.slug}><div className="vld-announcement-meta"><span><Newspaper size={13}/>{post.category || "UPDATE"}</span><time><CalendarDays size={13}/>{new Date(post.created_at).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}</time></div><h3>{post.title}</h3><p>{post.excerpt}</p><Link to={"/news/"+post.slug}>Read update <ArrowRight size={14}/></Link></article>)}</div> : <div className="vld-announcements-empty"><span className="vld-announcement-pulse"/><div><b>Nothing new has been posted just yet.</b><p>Official VeldoraMC updates will appear here as soon as they are published.</p></div><Link to="/news">Visit announcements <ArrowRight size={14}/></Link></div>}</section>
+    <section className="vld-announcements vld-section" id="announcements"><div className="vld-announcement-heading"><div><div className="vld-overline">FROM THE REALM <span>— LATEST UPDATES</span></div><h2>Word travels<br/><em>through the realm.</em></h2></div><Link className="vld-text-link" to="/news">All announcements <ArrowRight size={16}/></Link></div>{announcements.length ? <div className="vld-announcement-grid">{announcements.map((post) => <article className="vld-announcement-card" key={post.slug}><div className="vld-announcement-meta"><span><Newspaper size={13}/>{post.category || "UPDATE"}</span><time><CalendarDays size={13}/>{new Date(post.created_at).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}</time></div><h3>{post.title}</h3><p>{post.excerpt}</p><Link to={"/news/"+post.slug}>Read update <ArrowRight size={14}/></Link></article>)}</div> : <div className="vld-announcements-empty"><span className="vld-announcement-pulse"/><div><b>Nothing new has been posted just yet.</b><p>Official PrimalMC updates will appear here as soon as they are published.</p></div><Link to="/news">Visit announcements <ArrowRight size={14}/></Link></div>}</section>
 
     <section className="vld-gamemodes vld-section" id="gamemodes">
-      <div className="vld-section-heading"><div><div className="vld-overline">CHOOSE YOUR ADVENTURE <span>— EXPLORE</span></div><h2>Explore our<br/><em>gamemodes.</em></h2></div><p>Find your next way to play on VeldoraMC. Start with our featured experience and discover what makes the network yours.</p></div>
-      <Link to="/gamemodes" className="vld-gamemode-card"><div className="vld-gamemode-art"><img src={lifestealImage} alt="Minecraft Lifesteal world"/><span className="vld-gamemode-status"><i/> FEATURED GAMEMODE</span><span className="vld-gamemode-number">01</span></div><div className="vld-gamemode-copy"><span className="vld-overline">SURVIVAL • COMPETITIVE • COMMUNITY</span><h3>Lifesteal</h3><p>Build your base, team up with friends, explore the world, and grow your hearts through the featured VeldoraMC survival experience.</p><span className="vld-gamemode-link">Explore Lifesteal <ArrowRight size={16}/></span></div></Link>
+      <div className="vld-section-heading"><div><div className="vld-overline">CHOOSE YOUR ADVENTURE <span>— EXPLORE</span></div><h2>Explore our<br/><em>gamemodes.</em></h2></div><p>Find your next way to play on PrimalMC. Start with our featured experience and discover what makes the network yours.</p></div>
+      <Link to="/gamemodes" className="vld-gamemode-card"><div className="vld-gamemode-art"><img src={lifestealImage} alt="Minecraft Lifesteal world"/><span className="vld-gamemode-status"><i/> FEATURED GAMEMODE</span><span className="vld-gamemode-number">01</span></div><div className="vld-gamemode-copy"><span className="vld-overline">SURVIVAL • COMPETITIVE • COMMUNITY</span><h3>Lifesteal</h3><p>Build your base, team up with friends, explore the world, and grow your hearts through the featured PrimalMC survival experience.</p><span className="vld-gamemode-link">Explore Lifesteal <ArrowRight size={16}/></span></div></Link>
       <div className="vld-gamemode-note"><Sparkles size={15}/> More gamemodes and experiences will be revealed as the network grows.</div>
     </section>
 
     <section className="vld-intro vld-section" id="realm">
       <div className="vld-intro-art" aria-hidden="true"><div className="vld-art-ring vld-ring-a"/><div className="vld-art-ring vld-ring-b"/><div className="vld-art-heart"><HeartMark/></div><span className="vld-art-caption">ONE HEART. ONE LIFE. ONE LEGACY.</span></div>
-      <div className="vld-intro-copy"><div className="vld-overline">WELCOME TO VELDORAMC <span>— 001</span></div><h2>A network where<br/><em>every story begins.</em></h2><p>VeldoraMC brings players together through memorable Minecraft experiences, an active community, and a world that keeps growing.</p><p>Explore our gamemodes, meet your next teammates, and make your mark on the network.</p><a className="vld-text-link" href="#how-it-works">Discover how it works <ArrowRight size={16}/></a></div>
+      <div className="vld-intro-copy"><div className="vld-overline">WELCOME TO PRIMALMC <span>— 001</span></div><h2>A network where<br/><em>every story begins.</em></h2><p>PrimalMC brings players together through memorable Minecraft experiences, an active community, and a world that keeps growing.</p><p>Explore our gamemodes, meet your next teammates, and make your mark on the network.</p><a className="vld-text-link" href="#how-it-works">Discover how it works <ArrowRight size={16}/></a></div>
     </section>
 
     <section className="vld-world vld-section" id="how-it-works">
@@ -93,10 +93,10 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="vld-about vld-section" id="about"><div className="vld-about-panel"><div className="vld-about-image" style={{ backgroundImage: "url(" + lifestealImage + ")" }} aria-hidden="true"/><div className="vld-about-copy"><div className="vld-overline">MORE THAN A SERVER <span>— 003</span></div><h2>Find your people.<br/><em>Write your story.</em></h2><p>From first-time joins to long-running squads, the best parts of Minecraft happen together. Meet other players, find a team, and help shape VeldoraMC.</p><div className="vld-about-points"><span><Users size={17}/> Community-led</span><span><Zap size={17}/> Always evolving</span><span><Crown size={17}/> Your legacy</span></div></div></div></section>
+    <section className="vld-about vld-section" id="about"><div className="vld-about-panel"><div className="vld-about-image" style={{ backgroundImage: "url(" + lifestealImage + ")" }} aria-hidden="true"/><div className="vld-about-copy"><div className="vld-overline">MORE THAN A SERVER <span>— 003</span></div><h2>Find your people.<br/><em>Write your story.</em></h2><p>From first-time joins to long-running squads, the best parts of Minecraft happen together. Meet other players, find a team, and help shape PrimalMC.</p><div className="vld-about-points"><span><Users size={17}/> Community-led</span><span><Zap size={17}/> Always evolving</span><span><Crown size={17}/> Your legacy</span></div></div></div></section>
 
     <section className="vld-join vld-section" id="join"><div className="vld-join-orbit" aria-hidden="true"><div/><div/><div/></div><div className="vld-overline">YOUR NEXT CHAPTER STARTS HERE <span>— 004</span></div><h2>Claim your<br/><em>place in the realm.</em></h2><p>Copy the server address, launch Minecraft Java Edition, and join the adventure.</p><div className="vld-ip-card"><div className="vld-ip-label"><span className="vld-live-dot"/> SERVER ADDRESS</div><code>{SERVER_IP}</code><button type="button" onClick={copyIp} className="vld-copy-button" aria-label="Copy server address">{copied ? <Check size={16}/> : <Copy size={16}/>} {copied ? "COPIED" : "COPY IP"}</button></div><div className="vld-join-actions"><a className="vld-button vld-button-primary" href={DISCORD_URL} target="_blank" rel="noreferrer"><DiscordIcon/> Join the community <ArrowRight size={16}/></a><a className="vld-button vld-button-glass" href="#top"><Sparkles size={16}/> Back to top</a></div><div className="vld-edition-note">MINECRAFT JAVA EDITION <span>·</span> SERVER ADDRESS ABOVE</div></section>
 
-    <footer className="vld-footer"><a className="vld-brand" href="#top"><span className="vld-brand-mark"><HeartMark/></span><span className="vld-brand-name">VELDORA<span>MC</span></span></a><p>Built for the stories we make together.</p><div className="vld-footer-links"><a href={DISCORD_URL} target="_blank" rel="noreferrer"><MessageCircle size={15}/> Discord</a><a href="#join">Join the server <ArrowRight size={14}/></a></div><small>© {new Date().getFullYear()} VeldoraMC. Minecraft is a trademark of Mojang Studios. VeldoraMC is not affiliated with Mojang or Microsoft.</small></footer>
+    <footer className="vld-footer"><a className="vld-brand" href="#top"><span className="vld-brand-mark"><HeartMark/></span><span className="vld-brand-name">PRIMAL<span>MC</span></span></a><p>Built for the stories we make together.</p><div className="vld-footer-links"><a href={DISCORD_URL} target="_blank" rel="noreferrer"><MessageCircle size={15}/> Discord</a><a href="#join">Join the server <ArrowRight size={14}/></a></div><small>© {new Date().getFullYear()} PrimalMC. Minecraft is a trademark of Mojang Studios. PrimalMC is not affiliated with Mojang or Microsoft.</small></footer>
   </main>;
 }
