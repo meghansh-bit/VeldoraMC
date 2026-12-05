@@ -12,7 +12,7 @@ export default function StoreAccount() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
-  useSeo({ title: "Email Login", description: "Sign in or create your VeldoraMC store account.", path: "/store/account", noindex: true });
+  useSeo({ title: "Email Login", description: "Sign in or create your PrimalMC store account.", path: "/store/account", noindex: true });
 
   async function submit(event) {
     event.preventDefault();
@@ -37,7 +37,7 @@ export default function StoreAccount() {
     <main className="vstore-account-page">
       <section className="vstore-account-card vstore-account-success">
         <span className="vstore-account-icon"><CheckCircle2 size={27}/></span>
-        <span className="vstore-kicker">VELDORAMC ACCOUNT</span>
+        <span className="vstore-kicker">PRIMALMC ACCOUNT</span>
         <h1>Congratulations, <em>you're logged in!</em></h1>
         <p>Your email <b>{user.email}</b> is now signed in. You're ready to explore the store.</p>
         <div className="vstore-account-actions">
@@ -53,7 +53,7 @@ export default function StoreAccount() {
       <Link to="/" className="vstore-account-back">← Back to store</Link>
       <section className="vstore-account-card">
         <span className="vstore-account-icon"><UserRound size={25}/></span>
-        <span className="vstore-kicker">YOUR VELDORAMC ACCOUNT</span>
+        <span className="vstore-kicker">YOUR PRIMALMC ACCOUNT</span>
         <h1>{mode === "login" ? <>Welcome <em>back.</em></> : <>Create your <em>account.</em></>}</h1>
         <p>{mode === "login" ? "Enter your email and password to continue." : "Create an account and confirm your email to get started."}</p>
         <div className="vstore-auth-tabs">
