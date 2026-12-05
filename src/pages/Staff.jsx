@@ -148,7 +148,7 @@ export default function Staff() {
    useSeo({
     title: "Staff",
     description:
-      "Meet the founder behind VeldoraMC.",
+      "Meet the founder behind PrimalMC.",
     path: "/staff",
   });
 
@@ -157,7 +157,7 @@ export default function Staff() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
       <h1 className="title gold-gradient-text">Staff</h1>
-      <p className="p">Meet the founder behind VeldoraMC.</p>
+      <p className="p">Meet the founder behind PrimalMC.</p>
 
       {STAFF_TIERS.map((tier, i) => (
         <TierSection key={tier.key} tier={tier} isFirst={i === 0} />
