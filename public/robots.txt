@@ -6,4 +6,4 @@ Disallow: /store/account
 Disallow: /link-minecraft
 Disallow: /admin
 
-Sitemap: https://veldoramc.vercel.app/sitemap.xml
+Sitemap: https://primalmc.vercel.app/sitemap.xml
