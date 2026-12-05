@@ -6,7 +6,7 @@ import PixelButton from "../../ui/PixelButton";
 import HeroBackground from "./HeroBackground";
 import bdZoneLogo from "../../../assets/Logo/bd-zone-two.png";
 
-const SERVER_IP = "play.veldoramc.com";
+const SERVER_IP = "play.primalmc.com";
 
 export default function Hero() {
   const [copied, setCopied] = useState(false);
@@ -51,7 +51,7 @@ export default function Hero() {
       {/* Content — ekhon fully centered, logo r nichey */}
       <div className="relative z-100 mx-auto  w-full max-w-200 lg:mt-15 md:mt-15 sm:mt-15 mt-15 xs:mt-15">
         <h1 className="gradient-text  leading-tight pointer-events-none xs:text-[30px] md:text-[36px] text-[20px] sm:text-[36px] px-2">
-          Welcome to <span className="gold-gradient-text">VeldoraMC</span>
+          Welcome to <span className="gold-gradient-text">PrimalMC</span>
         </h1>
         <p className="text-(--color-text) lg:text-[15px] md:text-[15px] sm:text-[15px] text-[13px] pt-4 leading-relaxed sm:pt-6 sm:px-6 px-4">
           Experience a unique world where nature meets adventure. Join our
