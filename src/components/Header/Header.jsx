@@ -86,7 +86,7 @@ export default function Header() {
         <div className="vld-player-overlay" role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setLoginOpen(false); }}>
           <section className="vld-player-dialog" role="dialog" aria-modal="true" aria-labelledby="vld-player-title">
             <button className="vld-player-close" type="button" onClick={() => setLoginOpen(false)} aria-label="Close"><X size={19}/></button>
-            <span className="vld-player-kicker">WELCOME TO VELDORAMC</span>
+            <span className="vld-player-kicker">WELCOME TO PRIMALMC</span>
             <h2 id="vld-player-title">Choose how to <em>login.</em></h2>
             <div className="vld-login-methods">
               <button type="button" onClick={openPlayerIdentification}><UserRound size={19}/><span><strong>Continue with Minecraft</strong><small>Use your in-game username</small></span><ArrowRight size={17}/></button>
