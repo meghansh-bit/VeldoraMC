@@ -1,6 +1,6 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 
-const SITE_URL = (process.env.SITE_URL || "https://veldoramc.vercel.app").replace(/\/$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://primalmc.vercel.app").replace(/\/$/, "");
 const LAST_MOD = new Date().toISOString().slice(0, 10);
 
 // Only include canonical, public pages that currently exist in the router.
@@ -26,4 +26,4 @@ ${urls}
 
 mkdirSync("public", { recursive: true });
 writeFileSync("public/sitemap.xml", xml, "utf-8");
-console.log("sitemap.xml written for VeldoraMC");
+console.log("sitemap.xml written for PrimalMC");
