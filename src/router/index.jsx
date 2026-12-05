@@ -14,7 +14,7 @@ const LinkMinecraft = lazy(() => import("../pages/LinkMinecraft"));
 const PortalPage = lazy(() => import("../pages/PortalPage"));
 
 function RouteLoader() {
-  return <div role="status" aria-live="polite" style={{ minHeight: "45vh", display: "grid", placeItems: "center", color: "#d9b83e", background: "#09090d", font: "600 13px system-ui, sans-serif" }}>Loading VeldoraMC…</div>;
+  return <div role="status" aria-live="polite" style={{ minHeight: "45vh", display: "grid", placeItems: "center", color: "#d9b83e", background: "#09090d", font: "600 13px system-ui, sans-serif" }}>Loading PrimalMC…</div>;
 }
 
 function load(element) {
